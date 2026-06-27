@@ -1,0 +1,25 @@
+4 pillar of opps
+1.polymorphism
+2.encapsulation
+3.inheritance
+4.abstraction
+these pillars make code reusable,scalable and easy to maintain
+encapsulation:-
+----------------
+it is the process of binding the data and methods together or we can say binding variables and function together and restricting direct access to data.
+-private variable:  a variable which can not be access directly and represented using double underscore__
+-controlled access:
+-getter=read value
+-setter=modify value safely
+---------------------------------
+Abstraction: it is the process of hiding the internal implementation details and showing only essential functionality to the user 
+ex- atm machine
+python provides abstraction using:
+abstract base classes(Abc)
+abstract methods
+----------------------------------
+inheritance:- it is a mechanism where a child class acquires properties and methods of a parent class
+.code reusability
+.better organization
+.less duplication
+
